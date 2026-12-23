@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Andreas! 👋
 
-<!--
-**avdyk73/avdyk73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | AI & Automation
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm Andreas, a Python developer interested in building useful software, exploring artificial intelligence and automating everyday tasks.
+
+### 🚀 My Interests
+
+- 🐍 Python development
+- 🤖 Artificial Intelligence & LLMs
+- ⚙️ Automation and scripting
+- 🔌 API integrations
+- 💻 Building practical software applications
+
+### 🛠️ Technologies
+
+- Python
+- Git & GitHub
+- Visual Studio Code
+- FastAPI
+- Ollama
+
+### 🎯 Currently Exploring
+
+- AI-assisted software development
+- Local AI models
+- Python automation
+- AI agents
+
+---
+
+*Always learning, building and experimenting!* 🚀
