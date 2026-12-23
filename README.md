@@ -1,34 +1,36 @@
 # Hi, I'm Andreas! 👋
 
-### Python Developer | AI & Automation
+### Python Enthusiast | AI & Automation
 
 Welcome to my GitHub profile!
 
-I'm Andreas, a Python developer interested in building useful software, exploring artificial intelligence and automating everyday tasks.
+I'm a technology enthusiast with a passion for exploring Python, artificial intelligence and automation.
+
+I enjoy experimenting with new technologies, learning new skills and building small projects along the way.
 
 ### 🚀 My Interests
 
-- 🐍 Python development
+- 🐍 Learning and experimenting with Python
 - 🤖 Artificial Intelligence & LLMs
 - ⚙️ Automation and scripting
 - 🔌 API integrations
-- 💻 Building practical software applications
+- 💡 Exploring new technologies
 
-### 🛠️ Technologies
+### 🛠️ Tools & Technologies
 
 - Python
 - Git & GitHub
 - Visual Studio Code
-- FastAPI
 - Ollama
+- AI coding assistants
 
 ### 🎯 Currently Exploring
 
-- AI-assisted software development
+- AI-assisted coding
 - Local AI models
 - Python automation
-- AI agents
+- Building personal AI tools
 
 ---
 
-*Always learning, building and experimenting!* 🚀
+*Curious mind. Lifelong learner. Always experimenting!* 🚀
